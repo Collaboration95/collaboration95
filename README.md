@@ -1,6 +1,6 @@
-# Guru Prasath
+# Hey , I'm Guru 👋
 
-I build things in Singapore. Some start with a small annoyance on my Mac. Others start in a room full of people, with a deadline and an idea I hadn't planned for.
+I build things in SG. Some start with a small annoyance on my Mac. Others start in a room full of people, with a deadline and an idea I had not had yet.
 
 [Website](https://guruprasathgopal.vercel.app/) · [Writing](https://collaboration95.github.io/blog/) · [LinkedIn](https://www.linkedin.com/in/guruprasath3200/) · [Email](mailto:guruprasath3200@gmail.com)
 
