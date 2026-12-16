@@ -96,3 +96,9 @@ The Commons timing anecdote and screenshot-cleaner wording are adapted from Guru
 `assets/researchagent-main-stage.webp` is an authentic photo from the [AI Tinkerers Singapore 10 October 2026 gallery](https://singapore.aitinkerers.org/meetup/mu_oOS3ivaBeO4/gallery?page=2), credited there to Event attendee. [Original image](https://images.aitinkerers.org/blog_images/img-8343-jpeg-d9PM.jpg). The visible ResearchAgent screen establishes the project context. Resized proportionally from 5712 × 3213 to 1600 × 900; WebP quality 83; metadata removed; no crop or generated content. Gallery attribution appears in the README. No specific reuse license is asserted.
 
 Size: 212,858 bytes. SHA-256: `bb2818ff3242f99f0cb9f15c39b2e5be142cf61ae589bc6fe3e9a0e191fbd357`.
+
+## December 2026 refresh
+
+`assets/ai-tinkerers.jpg` is a photo from the [AI Tinkerers Singapore 10 October 2026 gallery](https://singapore.aitinkerers.org/meetup/mu_oOS3ivaBeO4/gallery?page=2), credited there to Event attendee. Resized to 1400 px wide JPEG. No crop or generated content. Size: 275,056 bytes. SHA-256: `ffd46fcf192777486664b5526881e764872c0675b825898f02752e86f391b539`.
+
+`assets/squeeze-in.webp`, `assets/a-lap-around-the-bay.webp` and `assets/dumpling-dash.svg` are illustrations based on project character art. See [CAST.md](CAST.md) for the characters and credits.

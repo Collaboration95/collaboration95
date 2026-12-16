@@ -1,85 +1,76 @@
-# Hey, I'm Guru.
+# Guru Prasath
 
 I build things in Singapore. Some start with a small annoyance on my Mac. Others start in a room full of people, with a deadline and an idea I hadn't planned for.
 
-[My website](https://guruprasathgopal.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/guruprasath3200/) · [Say hello](mailto:guruprasath3200@gmail.com)
+[Website](https://guruprasathgopal.vercel.app/) · [Writing](https://collaboration95.github.io/blog/) · [LinkedIn](https://www.linkedin.com/in/guruprasath3200/) · [Email](mailto:guruprasath3200@gmail.com)
 
-Here are a few things I've been making. *Shelf rearranged October 2026.*
+[![Guru on the main stage at AI Tinkerers Singapore, pointing at the ResearchAgent architecture slide](assets/ai-tinkerers.jpg)](https://www.linkedin.com/feed/update/urn:li:activity:7515218555169050625/)
 
-## A room that builds itself
+*Presenting [ResearchAgent](https://github.com/Collaboration95/theFastandtheFungible) on the main stage at AI Tinkerers Singapore, October 2026.* <sub>Photo: event attendee, via the [AI Tinkerers Singapore gallery](https://singapore.aitinkerers.org/meetup/mu_oOS3ivaBeO4/gallery?page=2).</sub>
 
-<a href="https://github.com/Collaboration95/common-grounds-makeathon"><img src="assets/commons-room.webp" width="720" alt="The Commons: a cartoon of the makeathon room, with a kopi cup, otters and other wished-for creatures walking among the tables."></a>
+## Wins
 
-At 10:01, the organisers started explaining the makeathon. By 10:04, I'd dropped all ten ideas I'd prepared.
+[![Squeeze In! The water cooler from The Commons holds a gold cup in the selfie. The agent and Pip have one each. Shopee Play’s yellow bean and the Theatre Chess robot show their finalist ribbons. Yaldi, Vock and Worry Bird squeeze into the back row.](assets/squeeze-in.webp)](assets/squeeze-in.webp)
 
-I ended up building **The Commons**: scan a QR code, wish for a creature, and watch it walk into a cartoon of the room you're sitting in. The agent writes its behaviour, tests it, fixes its bugs and draws it. Solo build; **Best Use of Tech** at Common Grounds.
+<details>
+<summary><strong>Spot the three guests</strong></summary>
 
-[The build and how it works →](https://github.com/Collaboration95/common-grounds-makeathon)
+[Yaldi](https://github.com/Collaboration95/yald) brought a magnifying glass. [Vock](https://github.com/Collaboration95/prompt-fu) is the avocado above Pip’s hard hat. [Worry Bird](https://github.com/Collaboration95/worry-bird) found a perch on the water cooler from The Commons. I let the cooler keep my gold cup.
 
-## My desktop used to be a graveyard of screenshots
+[Meet the cast and see the art credits](CAST.md)
 
-Hundreds of little mysteries I had to open one by one. So I made **Screenshot Declutterer**.
+</details>
 
-**Before:** a batch waiting for review. **After:** five queued for Trash, with Undo still there. These are synthetic demo screenshots; click either to look closer.
+<details>
+<summary><strong>Take a victory lap</strong></summary>
 
-<a href="assets/declutter-before.png"><img src="assets/declutter-before.png" width="350" alt="Before: the local screenshot board has 21 unsorted screenshots and a batch of five selected for review."></a> <a href="assets/declutter-after.png"><img src="assets/declutter-after.png" width="350" alt="After reviewing the batch: five screenshots are queued for Trash, sixteen remain unsorted, and Undo and Clean up 5 are available."></a>
+[![A Lap Around the Bay. The agent, Pip and the water cooler from The Commons carry gold cups on a paper plane over Singapore’s Marina Bay at sunset. The robot and bean hold blue and red ribbons. Vock clings to the tail as Worry Bird flies alongside.](assets/a-lap-around-the-bay.webp)](assets/a-lap-around-the-bay.webp)
 
-Keep, rename, compare similar images, change your mind. Nothing goes to macOS Trash until you confirm. Optional naming runs on the Mac too.
+*A Lap Around the Bay* · [Vock](https://github.com/Collaboration95/prompt-fu) got the last seat. [Worry Bird](https://github.com/Collaboration95/worry-bird) didn’t need a boarding pass.
 
-[Run it locally →](https://github.com/Collaboration95/screenshot-declutterer)
+</details>
 
-## How much of a map do you actually need?
+- **[ResearchAgent](https://github.com/Collaboration95/theFastandtheFungible)** · First place, Ripple track, SingHacks 2026
+- **[Plotline](https://github.com/Collaboration95/hr-2026)** · Won the SystemEarth track, Hack & Hire: Sustainability Edition 2026
+- **[The Commons](https://github.com/Collaboration95/common-grounds-makeathon)** · First place for Best Use of Tech, Common Ground Makeathon 2026 (solo)
+- **Fitback** · First place in Design AI, SUTD InspireCon 2025
 
-**Plotline** keeps what a forest-map screening rule needs, then checks that the smaller representation gives the same answers.
+## Games I built at hackathons
 
-<a href="https://github.com/Collaboration95/hr-2026/blob/main/artifacts/decision/proof-v1.json"><img src="assets/plotline-proof.svg" width="720" alt="Plotline retained proof: 744,732 cells checked for each of two screening contracts, with zero mismatches between original layers and the compact representation. Scope: the pinned region, input versions and written rules."></a>
+All of them play in the browser at **[Guru's Arcade](https://18-139-127-128.sslip.io/arcade/)**.
 
-**744,732 cells per contract. Zero mismatches.** A bounded hackathon experiment, with the rule and retained evidence open to inspection.
+[![Play Room Ninja. Giri and a tiny ninja chase six dumplings past a cup of kopi on the Singapore waterfront.](assets/dumpling-dash.svg)](https://18-139-127-128.sslip.io/arcade/room-ninja/)
 
-[Read the experiment](https://github.com/Collaboration95/hr-2026) · [Inspect the proof](https://github.com/Collaboration95/hr-2026/blob/main/artifacts/decision/proof-v1.json)
+- **[Room Ninja](https://18-139-127-128.sslip.io/arcade/room-ninja/)** · Snap a photo of a room and a tiny ninja parkours across your furniture.
+- **[Prompt Fu](https://18-139-127-128.sslip.io/arcade/prompt-fu/play/)** · Describe a snack, and it becomes a fighter.
+- **[Theatre Chess](https://18-139-127-128.sslip.io/)** · Voice chess against a robot with opinions. Top 4, Inworld track, AI Voice Hackathon.
+- **[Kaya Caper](https://18-139-127-128.sslip.io/arcade/kaya-caper/)** · Catch the kaya toast thief with SQL `WHERE` clauses.
+- **[Shopee Play](https://18-139-127-128.sslip.io/arcade/mini/play/)** · Sixteen 20-second games made from everyday products. Top 5 finalist, Sea × OpenAI Codex Hackathon, Kuala Lumpur.
 
-## An agent bought an article. Now what?
+## Earlier
 
-For **ResearchAgent**, our team kept coming back to three questions: is it worth buying, did the right evidence arrive, and can someone follow what happened?
+**[Screenshot Declutterer](https://github.com/Collaboration95/screenshot-declutterer)** · My desktop used to be a graveyard of screenshots. Now I review them in batches, rename them, and nothing goes to Trash until I confirm.
 
-**1. Set a budget → 2. Check the evidence → 3. Keep the receipt.**
+<a href="assets/declutter-before.png"><img src="assets/declutter-before.png" width="350" alt="Before: 21 unsorted screenshots with a batch of five selected for review."></a> <a href="assets/declutter-after.png"><img src="assets/declutter-after.png" width="350" alt="After: five screenshots queued for Trash, with Undo still available."></a>
 
-<a href="assets/research-plan.jpg"><img src="assets/research-plan.jpg" width="230" alt="Step 1: ResearchAgent asks a question and sets a spending budget."></a> <a href="assets/research-proof.jpg"><img src="assets/research-proof.jpg" width="230" alt="Step 2: the answer view shows passages, sources and a proof-check trail."></a> <a href="assets/research-receipt.jpg"><img src="assets/research-receipt.jpg" width="230" alt="Step 3: an itemised testnet receipt records the evidence purchase."></a>
+**[Plotline](https://github.com/Collaboration95/hr-2026)** · Shrinks a forest map down to what a screening rule needs, then proves it gives the same answers. 744,732 cells per contract, zero mismatches.
 
-SingHacks finalist, built with my team. On **10 October 2026**, I took ResearchAgent to the **main stage at AI Tinkerers Singapore**. The live demo ran on Google Cloud Run and placed among the **top three Cloud Run demos**, earning US$100 in cloud credits.
+<a href="https://github.com/Collaboration95/hr-2026/blob/Main/artifacts/decision/proof-v1.json"><img src="assets/plotline-proof.svg" width="720" alt="Plotline proof: 744,732 cells checked per contract, zero mismatches."></a>
 
-<a href="https://guruprasathgopal.vercel.app/journal/researchagent-main-stage"><img src="assets/researchagent-main-stage.webp" width="720" alt="ResearchAgent’s answer and spending budget projected beside a presenter at the Singtel podium during AI Tinkerers Singapore."></a>
+**[Yald](https://github.com/Collaboration95/yald)** · A tab that shows where my coding-agent tokens go.
 
-<sub>Photo: event attendee, via the <a href="https://singapore.aitinkerers.org/meetup/mu_oOS3ivaBeO4/gallery?page=2">AI Tinkerers Singapore event gallery</a>. <a href="https://collaboration95.github.io/theFastandtheFungible/slides/">The slides from the talk →</a></sub>
+**[talktoit](https://github.com/Collaboration95/talktoit)** · Ask questions of an Apple Health export. The importer went from 26 minutes to 9.77 seconds.
 
-Fictional articles and XRPL Testnet, with challenges and refunds in the demo. The Cloud Run deployment has been retired; the walkthrough is still there.
+**[Fitback](https://github.com/Collaboration95/DetectT)** · Our capstone's two-photo sizing project. The camera guides your pose before it captures.
 
-[Follow the walkthrough →](https://github.com/Collaboration95/theFastandtheFungible#readme)
+<a href="https://github.com/Collaboration95/DetectT"><img src="assets/fitback-camera.webp" width="560" alt="DetectT: camera feed beside a mirrored view with pose landmarks."></a>
 
-## Two tabs I keep around
+**[Sushi Shakedown](https://github.com/Collaboration95/Sushi-Shakedown)** · Team Unity game. I did the backgrounds and NPCs.
 
-**[yald](https://github.com/Collaboration95/yald)** started because I wanted to know where my coding-agent tokens were going. Now it's a tab that's always open. Read-only local reports; the cost chart estimates API prices, not my subscription bill. Public preview.
+**[Breakout](https://github.com/Collaboration95/Breakout_C)** · Team course project in C and SDL2.
 
-Then there's **[talktoit](https://github.com/Collaboration95/talktoit)**, for asking questions of an Apple Health export. The interesting bit turned out to be the importer: one recorded M1 benchmark went from about 26 minutes to 9.77 seconds. [The measurement, without anyone's health records.](https://gist.github.com/Collaboration95/f5f5f7414e04cb5c75e2d2e4274b3bcb)
+<a href="https://github.com/Collaboration95/Sushi-Shakedown"><img src="assets/sushi-shakedown.webp" width="350" alt="Sushi Shakedown: a pixel-art sushi counter with waiting customers."></a> <a href="https://github.com/Collaboration95/Breakout_C"><img src="assets/breakout-menu.webp" width="350" alt="Breakout's brick-framed menu."></a>
 
-## Earlier, I was teaching a camera where to look
+Also: [Rewind](https://github.com/Collaboration95/rewind-app) · [FlickPond](https://github.com/Collaboration95/dc2) · [uno-dos-tres](https://github.com/Collaboration95/uno-dos-tres) · [MandateFlow](https://github.com/tradaokamsa/MandateFlow) · [Handoff](https://github.com/Collaboration95/handoff) · [StyleMind](https://github.com/Collaboration95/stylemind) · [FindMyCar](https://github.com/Collaboration95/FindMyCar_50.046) · [Raft movie booking](https://github.com/Collaboration95/Movie_Booking_Backend_Chubby-Raft)
 
-<a href="https://github.com/Collaboration95/DetectT"><img src="assets/fitback-camera.webp" width="560" alt="DetectT's public prototype shows the camera feed beside a mirrored view with pose landmarks overlaid."></a>
-
-**Fitback** was our capstone team's two-photo sizing project. The public **DetectT** prototype shows the pose-guidance and capture part; getting two model runtimes to cooperate meant isolating the older runtime in a worker.
-
-Our team took [first place in Design AI at InspireCon 2025](https://www.sutd.edu.sg/media-releases-listing/sutd-students-partner-top-firms-including-loreal-db-schenker-changi-airport-group-in-first-inspirecon-showcase/). [Here's the camera code.](https://github.com/Collaboration95/DetectT)
-
-## A couple of older saves
-
-<a href="https://github.com/Collaboration95/Sushi-Shakedown"><img src="assets/sushi-shakedown.webp" width="350" alt="Sushi Shakedown: a pixel-art sushi counter with waiting customers and ingredients to prepare."></a> <a href="https://github.com/Collaboration95/Breakout_C"><img src="assets/breakout-menu.webp" width="350" alt="Our Breakout game's brick-framed menu, with quick game, load game, high score and settings buttons."></a>
-
-Sushi orders on one side, bouncing bricks on the other. **[Sushi Shakedown](https://github.com/Collaboration95/Sushi-Shakedown)** is a team Unity game ([upstream](https://github.com/jaga991/Sushi-Shakedown)); I worked on backgrounds and NPCs. **[Breakout](https://github.com/Collaboration95/Breakout_C)** is an earlier team course project in C and SDL2. Saves, scores, sound, and a lot of bouncing.
-
----
-
-There are other threads too: **[Rewind](https://github.com/Collaboration95/rewind-app)**, our group time-capsule prototype; **[FlickPond](https://github.com/Collaboration95/dc2)**, our course team's video pipeline; and **[uno-dos-tres](https://github.com/Collaboration95/uno-dos-tres)**, a phone camera reading Uno cards.
-
-Further along the trail: [provenance-aware permissions with the MandateFlow team](https://github.com/tradaokamsa/MandateFlow), [Handoff's evidence-to-invoice experiment](https://github.com/Collaboration95/handoff), [StyleMind's fashion conversations](https://github.com/Collaboration95/stylemind), [a Raspberry Pi looking for parked cars](https://github.com/Collaboration95/FindMyCar_50.046), and [an educational Raft-style booking simulation](https://github.com/Collaboration95/Movie_Booking_Backend_Chubby-Raft).
-
-<sub>Project screenshots, not stock art. <a href="ASSET_SOURCES.md">Image sources and context</a>.</sub>
+<sub>[Cast and credits](CAST.md) · [Image sources](ASSET_SOURCES.md)</sub>
